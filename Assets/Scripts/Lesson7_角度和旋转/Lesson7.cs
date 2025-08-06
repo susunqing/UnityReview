@@ -49,6 +49,7 @@ public class Lesson7 : MonoBehaviour
         //参数二：相对于那一个点的 哪一个轴转圈圈
         //参数三：转的度数  旋转速度 * 时间
         this.transform.RotateAround(Vector3.zero, Vector3.right, 10 * Time.deltaTime);
+        
         #endregion
     }
 
